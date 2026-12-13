@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+dist/
+release/
+build/DreameStationRepair/
+build/*.spec
+*.json
+captcha.png
+.DS_Store
